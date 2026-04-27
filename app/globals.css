@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Saira+Condensed:wght@400;700;900&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  font-family: 'Saira Condensed', system-ui, -apple-system, sans-serif;
+  background: #FFFFFF;
+  color: #0A0A0A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body { min-height: 100dvh; }
+
+a { color: inherit; text-decoration: none; }
+
+button { font-family: inherit; cursor: pointer; }
+
+/* Brand utilities */
+.skewed { transform: skewX(-10deg); display: inline-block; }
+.italic-russo { font-family: 'Russo One', sans-serif; font-style: italic; letter-spacing: -0.02em; }
+.italic-saira { font-family: 'Saira Condensed', sans-serif; font-style: italic; font-weight: 900; letter-spacing: 0.02em; }
+
+/* Illustrative-data marker — used throughout dashboard */
+.illustrative-tag {
+  font-family: 'Saira Condensed', sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 11px;
+  color: #999999;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.dashboard-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  padding: 20px;
+  position: relative;
+}
+
+.dashboard-card-title {
+  font-family: 'Saira Condensed', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 15px;
+  color: #333333;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.metric-big {
+  font-family: 'Russo One', sans-serif;
+  font-style: italic;
+  font-size: 38px;
+  color: #0A0A0A;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.metric-label {
+  font-family: 'Saira Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Watermark banner at top of dashboard */
+.watermark-banner {
+  background: repeating-linear-gradient(45deg, #FFF8DC 0, #FFF8DC 12px, #FFF4C4 12px, #FFF4C4 24px);
+  border-left: 4px solid #FFB700;
+  padding: 14px 20px;
+  margin-bottom: 24px;
+  font-family: 'Saira Condensed', sans-serif;
+  font-size: 14px;
+  color: #5A4500;
+  font-weight: 700;
+}
+
+button:focus-visible { outline: 3px solid #A4E132; outline-offset: 2px; }
+
+/* Mobile-first responsive grid utility */
+.grid-2 { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+
+.grid-3 { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
