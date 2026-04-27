@@ -75,7 +75,7 @@ export default function HomePage() {
           color: HYPE_BLACK,
           opacity: 0.7,
         }}>
-          Prototype by Khal Khalaf · April 2026 · Built on Next.js + Vercel
+          Prototype by Khalifa Saber · April 2026 · Built on Next.js + Vercel
         </div>
       </div>
     </div>
